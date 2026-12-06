@@ -10,11 +10,11 @@ permalink: /vacancies
 
 We have two open PhD positions at Otto-von-Guericke University Magdeburg. Each is funded for 3 years.
 
-### [PhD position 1: gaze sampling and neural representations](https://ovgu.b-ite.careers/jobposting/be1d5ef48727048f8272e6f6508641a8b4f985510?ref=homepage) (co-supervised by me and Prof. Stefan Pollmann)
+### [PhD position 1: gaze sampling and neural representations](https://ovgu.b-ite.careers/jobposting/be1d5ef48727048f8272e6f6508641a8b4f985510?ref=homepage) (co-supervised by me and Prof. Stefan Pollmann) <span class="hiring-badge">Hiring</span>
 
 Gaze sampling, its neural trace, and neural network learning theory. You will work on how gaze sampling shapes neural representations, and on neural network models of learning that connect to these data. E13 TV-L, 3 years from 1 April 2027, deadline 15 January 2027 (ad no. 241/2026). [Read the official posting and apply at OVGU](https://ovgu.b-ite.careers/jobposting/be1d5ef48727048f8272e6f6508641a8b4f985510?ref=homepage).
 
-### [PhD position 2: information seeking and belief updating]({{ site.url }}{{ site.baseurl }}/files/PhD_position_Cao_lab_OVGU.pdf)
+### [PhD position 2: information seeking and belief updating]({{ site.url }}{{ site.baseurl }}/files/PhD_position_Cao_lab_OVGU.pdf) <span class="hiring-badge">Hiring</span>
 
 Information seeking, decision-making and belief updating in humans. You will run MEG, EEG and eye-tracking experiments and apply computational models to behavioral and neural data. E13 TV-L, 3 years from 1 April 2027, deadline 30 January 2027. [Download the full position description (PDF)]({{ site.url }}{{ site.baseurl }}/files/PhD_position_Cao_lab_OVGU.pdf).
 
