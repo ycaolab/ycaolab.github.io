@@ -16,7 +16,7 @@ Gaze sampling, its neural trace, and neural network learning theory. You will wo
 
 ### PhD position 2
 
-Active information seeking and attention allocation, and the role of inductive bias. You will combine behavior, neural recordings, and computational modeling. <span class="soon">[\*official post coming soon]</span>
+Active information seeking and attention allocation, and the role of inductive bias. You will combine behavior, neural recordings, and computational modeling. <span class="soon">[\*official post coming soon]</span> [Read the full position description]({{ site.url }}{{ site.baseurl }}/phd/).
 
 ### Research assistants and master's students
 
