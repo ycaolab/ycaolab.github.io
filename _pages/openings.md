@@ -12,11 +12,11 @@ We have two open PhD positions at Otto-von-Guericke University Magdeburg. Each i
 
 ### [PhD position 1: gaze sampling and neural representations](https://ovgu.b-ite.careers/jobposting/be1d5ef48727048f8272e6f6508641a8b4f985510?ref=homepage) (co-supervised by me and Prof. Stefan Pollmann)
 
-Gaze sampling, its neural trace, and neural network learning theory. You will work on how gaze sampling shapes neural representations, and on neural network models of learning that connect to these data. 50 %, E13 TV-L, 3 years from 1 April 2027, deadline 15 January 2027 (ad no. 241/2026). [Read the official posting and apply at OVGU](https://ovgu.b-ite.careers/jobposting/be1d5ef48727048f8272e6f6508641a8b4f985510?ref=homepage).
+Gaze sampling, its neural trace, and neural network learning theory. You will work on how gaze sampling shapes neural representations, and on neural network models of learning that connect to these data. E13 TV-L, 3 years from 1 April 2027, deadline 15 January 2027 (ad no. 241/2026). [Read the official posting and apply at OVGU](https://ovgu.b-ite.careers/jobposting/be1d5ef48727048f8272e6f6508641a8b4f985510?ref=homepage).
 
-### [PhD position 2: information sampling and belief updating]({{ site.url }}{{ site.baseurl }}/files/PhD_position_Cao_lab_OVGU.pdf)
+### [PhD position 2: information seeking and belief updating]({{ site.url }}{{ site.baseurl }}/files/PhD_position_Cao_lab_OVGU.pdf)
 
-Information sampling, decision-making and belief updating in humans. You will run your own MEG, EEG and eye-tracking experiments, model behavioral and neural data computationally, and start with existing MEG datasets. 65 %, E13 TV-L, 3 years from 1 April 2027, deadline 30 January 2027. [Download the full position description (PDF)]({{ site.url }}{{ site.baseurl }}/files/PhD_position_Cao_lab_OVGU.pdf).
+Information seeking, decision-making and belief updating in humans. You will run MEG, EEG and eye-tracking experiments and apply computational models to behavioral and neural data. E13 TV-L, 3 years from 1 April 2027, deadline 30 January 2027. [Download the full position description (PDF)]({{ site.url }}{{ site.baseurl }}/files/PhD_position_Cao_lab_OVGU.pdf).
 
 ### Research assistants and master's students
 
