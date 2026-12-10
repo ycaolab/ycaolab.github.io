@@ -14,7 +14,7 @@ We have one open postdoc position and two open PhD positions at Otto-von-Guerick
 
 <span style="color:#1f3f73">[*official application portal open soon]</span>
 
-Information sampling in naturalistic visual scenes. You will run 3T and 7T fMRI experiments to study how people sample information from naturalistic visual scenes, and how attention and learning shape this sampling. You will apply computational models to behavioral and neural data.
+Information sampling in naturalistic visual scenes. You will run 3T and 7T fMRI and MEG experiments to study how people sample information from naturalistic visual scenes, and how attention and learning shape this sampling. You will apply computational models to behavioral and neural data. Topics are open and can be tailored to the individual.
 
 ### <span class="hiring-badge">#HIRING</span> [PhD position 1: gaze sampling and neural representations](https://ovgu.b-ite.careers/jobposting/be1d5ef48727048f8272e6f6508641a8b4f985510?ref=homepage) (co-supervised by me and Prof. Stefan Pollmann)
 
