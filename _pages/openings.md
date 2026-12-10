@@ -22,7 +22,7 @@ Gaze sampling, its neural trace, and neural network learning theory. You will wo
 
 ### <span class="hiring-badge">#HIRING</span> [PhD position 2: information seeking and belief updating]({{ site.url }}{{ site.baseurl }}/files/PhD_position_Cao_lab_OVGU.pdf)
 
-<span style="color:#1f3f73">*Official portal opening shortly</span>
+<span style="color:#1f3f73">*[Official posting and application portal](https://ovgu.b-ite.careers/f1kkx)</span>
 
 Information seeking, decision-making and belief updating in humans. You will run MEG, EEG and eye-tracking experiments and apply computational models to behavioral and neural data. E13 TV-L, 3 years from 1 April 2027, deadline 30 January 2027. [Detailed position description (PDF)]({{ site.url }}{{ site.baseurl }}/files/PhD_position_Cao_lab_OVGU.pdf).
 
