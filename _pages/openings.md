@@ -12,7 +12,7 @@ We have one open postdoc position and two open PhD positions at Otto-von-Guerick
 
 ### <span class="hiring-badge">#HIRING</span> Postdoc position, 100% (co-supervised by me and Prof. Stefan Pollmann)
 
-<span style="color:#1f3f73">[*official application portal open soon]</span>
+<span style="color:#1f3f73">*Official portal opening shortly</span>
 
 Information sampling in naturalistic visual scenes. You will run 3T and 7T fMRI and MEG experiments to study how people sample information from naturalistic visual scenes, and how attention and learning shape this sampling. You will apply computational models to behavioral and neural data. Topics are open and can be tailored to the individual.
 
@@ -21,6 +21,8 @@ Information sampling in naturalistic visual scenes. You will run 3T and 7T fMRI 
 Gaze sampling, its neural trace, and neural network learning theory. You will work on how gaze sampling shapes neural representations, and on neural network models of learning that connect to these data. E13 TV-L, 3 years from 1 April 2027, deadline 15 January 2027 (ad no. 241/2026). [Read the official posting and apply at OVGU](https://ovgu.b-ite.careers/jobposting/be1d5ef48727048f8272e6f6508641a8b4f985510?ref=homepage).
 
 ### <span class="hiring-badge">#HIRING</span> [PhD position 2: information seeking and belief updating]({{ site.url }}{{ site.baseurl }}/files/PhD_position_Cao_lab_OVGU.pdf)
+
+<span style="color:#1f3f73">*Official portal opening shortly</span>
 
 Information seeking, decision-making and belief updating in humans. You will run MEG, EEG and eye-tracking experiments and apply computational models to behavioral and neural data. E13 TV-L, 3 years from 1 April 2027, deadline 30 January 2027. [Detailed position description (PDF)]({{ site.url }}{{ site.baseurl }}/files/PhD_position_Cao_lab_OVGU.pdf).
 
