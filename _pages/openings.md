@@ -8,7 +8,7 @@ permalink: /vacancies
 
 # Join
 
-We have one open postdoc position and two open PhD positions at Otto-von-Guericke University Magdeburg. The PhD positions are funded for 3 years.
+We have one open postdoc position and two open PhD positions at Otto-von-Guericke University Magdeburg.
 
 ### <span class="hiring-badge">#HIRING</span> Postdoc position, 100% (co-supervised by me and Prof. Stefan Pollmann)
 
